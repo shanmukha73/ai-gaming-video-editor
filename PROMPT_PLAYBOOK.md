@@ -2,7 +2,7 @@
 
 > **Zero coding needed!** Just open this folder inside **Google Antigravity**, copy the exact prompts below, replace the `<PLACEHOLDERS>`, and talk to the AI like a human video editor.
 >
-> **Gaming Edition by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)** • [www.everyly.in](https://www.everyly.in)
+> **Gaming Edition by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)**
 
 ---
 

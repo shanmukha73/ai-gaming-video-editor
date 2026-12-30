@@ -22,4 +22,4 @@ An agentic video editing system powered by Google Antigravity + Remotion + FFmpe
 **Sacred Originals Rule:** Never modify, move, or rename raw recordings. Inputs live inside `projects/<name>/`.
 
 ---
-**Gaming Edition by [Shanmukha RS (@shanmukha73)](https://github.com/shanmukha73)** • [www.everyly.in](https://www.everyly.in) • See [`CREDITS.md`](./CREDITS.md) for upstream attribution.
+**Gaming Edition by [Shanmukha RS (@shanmukha73)](https://github.com/shanmukha73)** • See [`CREDITS.md`](./CREDITS.md) for upstream attribution.

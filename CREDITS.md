@@ -1,7 +1,7 @@
 # Credits & Attribution
 
 ## Gaming Edition — Developed & Maintained by
-**Shanmukha RS** ([@shanmukha73](https://github.com/shanmukha73) • [YouTube @DarthVaderXP](https://www.youtube.com/@DarthVaderXP) • [www.everyly.in](https://www.everyly.in))
+**Shanmukha RS** ([@shanmukha73](https://github.com/shanmukha73) • [YouTube @DarthVaderXP](https://www.youtube.com/@DarthVaderXP))
 - Gaming Edition workflow (`gaming-editor` V6 Permanent Standard)
 - Sacred Aim / Action Clear-Zone overlay architecture (`GamingShortsV6Template.tsx`)
 - Express Train banners, die-cut glossy Sticker-Slams, outer-corner `HAHA!` reactions & spark-burst transitions

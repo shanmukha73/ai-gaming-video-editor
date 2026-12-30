@@ -1,6 +1,6 @@
 # Quick Setup Guide (Turnkey Shareable Template)
 
-> **Gaming Edition by [Shanmukha RS (@shanmukha73)](https://github.com/shanmukha73)** • [www.everyly.in](https://www.everyly.in)
+> **Gaming Edition by [Shanmukha RS (@shanmukha73)](https://github.com/shanmukha73)**
 
 Everything is pre-bundled so you can go straight from raw gameplay to **Shorts + Long-Form + YouTube-safe Thumbnails**:
 - **All 10 AI editing skills** (`gaming-editor`, `setup-editor`, `shorts`, `cut`, `motion`, `description`, etc.)

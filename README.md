@@ -116,7 +116,6 @@ Most auto-clippers chop random deaths, cover your crosshair with huge captions, 
 **Gaming Edition developed & maintained by Shanmukha RS**
 
 - **GitHub:** [@shanmukha73](https://github.com/shanmukha73)
-- **Website:** [www.everyly.in](https://www.everyly.in)
 - **Location:** IIIT Hyderabad, India
 - **Tech Stack:** Full-Stack Engineer — Angular • Node.js • NestJS • System Design • AI Video Automation
 - **Gaming Channel:** [DarthVaderXP on YouTube](https://www.youtube.com/@DarthVaderXP) (CS2, GTA 6, Hindi/English Gaming Chaos)
