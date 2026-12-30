@@ -61,6 +61,8 @@ remotion/dist/
 !projects/_assets/music/**
 !projects/_assets/sfx/
 !projects/_assets/sfx/**
+!docs/showcase/
+!docs/showcase/**
 
 # --- OS / editor junk ---
 .DS_Store
