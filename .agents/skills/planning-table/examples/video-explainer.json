@@ -1,0 +1,37 @@
+{
+  "title": "Video & 3D Explainer Pre-Production",
+  "started": "2026-12-28T06:00:00Z",
+  "style": "space",
+  "rounds": 2,
+  "reviewer": {
+    "name": "Retention Critic",
+    "job": "Ruthless YouTube/Shorts viewer and QA lead. Catch weak 0-3s hooks, unverified claims, bloated pacing, missing requested timestamps, caption-sync hazards, framing/crop issues, and overlapping text before rendering.",
+    "color": "#ff5f7e"
+  },
+  "roles": [
+    {
+      "id": "researcher",
+      "name": "Researcher",
+      "job": "Verify every fact, statistic, date, dollar amount, and source. Flag anything unverified or speculative. Output concrete bullet lists and timeline milestones.",
+      "color": "#6fb4ff"
+    },
+    {
+      "id": "writer",
+      "name": "Script Writer",
+      "job": "Write a tight, high-retention script with an immediate 0-3s hook, clear spoken lines sized accurately to each scene slot (~2.4 words/sec), and a memorable payoff.",
+      "color": "#5ef0c1"
+    },
+    {
+      "id": "director",
+      "name": "3D Director",
+      "job": "Design the visual storyboard: scene-by-scene 3D objects/QuorumKit components, camera movement, color mood, exact 9:16/16:9 crop safety, HUD badge placement, and audio/SFX cues.",
+      "color": "#ffb36b"
+    }
+  ],
+  "docs": [
+    { "file": "01-facts.md", "owner": "researcher", "title": "Verified Facts & Sources" },
+    { "file": "02-script.md", "owner": "writer", "title": "Hook, Script & VO Timing" },
+    { "file": "03-storyboard.md", "owner": "director", "title": "3D Scenes, Framing & SFX" }
+  ],
+  "rules": "Never invent numbers or quotes. Every scene must fit inside its exact duration slot without overlapping headlines or cropping the subject. Check 9:16 facecam/character X-positions before approving."
+}

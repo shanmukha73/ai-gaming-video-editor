@@ -1,0 +1,45 @@
+{
+  "title": "Planning the new checkout",
+  "started": "2026-01-01T09:00:00Z",
+  "style": "space",
+  "rounds": 2,
+  "reviewer": {
+    "name": "Critic",
+    "job": "A hard-to-please owner and an expert reviewer. Check claims about the code in the code."
+  },
+  "roles": [
+    {
+      "id": "product",
+      "name": "Product manager",
+      "job": "Who it is for, the promise, goals and non-goals, scope by phase, and the journeys step by step, with what can go wrong."
+    },
+    {
+      "id": "ux",
+      "name": "UX designer",
+      "job": "Every screen: purpose, parts from top to bottom, exact labels, and its states (first time, empty, working, full, error, offline)."
+    },
+    {
+      "id": "architect",
+      "name": "Architect",
+      "job": "Parts today and after, data, limits, error cases, tests, build order and risks."
+    }
+  ],
+  "docs": [
+    {
+      "file": "01-product.md",
+      "owner": "product"
+    },
+    {
+      "file": "02-journeys.md",
+      "owner": "product"
+    },
+    {
+      "file": "03-screens.md",
+      "owner": "ux"
+    },
+    {
+      "file": "04-architecture.md",
+      "owner": "architect"
+    }
+  ]
+}

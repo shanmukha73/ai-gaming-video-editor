@@ -1,0 +1,47 @@
+{
+  "title": "Opening a small restaurant",
+  "started": "2026-01-01T09:00:00Z",
+  "style": "paper",
+  "rounds": 2,
+  "rules": "Give amounts in euros. Mark every guess as a guess.",
+  "reviewer": {
+    "name": "Regular guest",
+    "job": "Somebody who eats out twice a week. Would I come, would I come back, and does the money add up?",
+    "color": "#ff8fb3"
+  },
+  "roles": [
+    {
+      "id": "chef",
+      "name": "Chef",
+      "job": "The menu, the kitchen, suppliers and what one evening looks like.",
+      "color": "#ffb067"
+    },
+    {
+      "id": "host",
+      "name": "Host",
+      "job": "The room, the service, opening hours and how a guest books."
+    },
+    {
+      "id": "books",
+      "name": "Bookkeeper",
+      "job": "What it costs to open, prices, and when it starts to earn."
+    }
+  ],
+  "docs": [
+    {
+      "file": "01-menu.md",
+      "title": "Menu and kitchen",
+      "owner": "chef"
+    },
+    {
+      "file": "02-evening.md",
+      "title": "An evening here",
+      "owner": "host"
+    },
+    {
+      "file": "03-money.md",
+      "title": "Money",
+      "owner": "books"
+    }
+  ]
+}
