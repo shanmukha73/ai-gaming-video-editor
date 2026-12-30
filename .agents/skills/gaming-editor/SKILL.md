@@ -66,6 +66,7 @@ description: AI Gaming Video Editing & YouTube Growth System (CS2, GTA 6, highli
 - **NEVER** chop complete kills, jokes, or robbery scenes into choppy 1.5s clips just to inflate `scene_cut_rate`. Story, accuracy, and continuity ALWAYS outrank the score.
 
 ## Viral Retention Blueprint (CS2 & GTA 6 — Shorts + Long-Form!)
+- **Crisp Shorts Duration Rule:** Target **`30–45s` (max `50s`!)** — keep every Short tight, punchy, and rewatchable. Go past `45s` *only* when a complete kill sequence, clutch, or GTA arc genuinely needs those extra seconds (never pad with dead walking, reloading, or filler!).
 Structure every high-retention edit using this exact rhythm so viewers don't swipe away:
 1. **Opening Hook (`0–3s`):** Start on frame-1 action (kill, explosion, hilarious shout, or teaser flash of the wildest moment) — ZERO slow intros, logos, or silent walk-ups.
 2. **Lock-In Zone (`3–6s`):** Immediately lock curiosity by establishing the stake in 1 punchy line or visual (e.g., `"12–11 Match Point"`, `"Watch the sticky bombs..."`, `"Wait for #4..."`).

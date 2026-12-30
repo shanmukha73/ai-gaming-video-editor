@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.0.1 — Crisp Shorts Pacing & Viral Retention Blueprint (2026-12-30)
+**Maintained by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)**
+
+### Added
+- **Crisp Shorts Duration Cap (`30–45s` target, `50s` max):** Keeps Shorts tight and rewatchable without cutting off genuine kills/clutches/arcs.
+- **Viral Retention Blueprint:** Opening Hook (`0–3s`) → Lock-In Zone (`3–6s`) → Body Block 1 → Rehook 1 → Body Block 2 → Rehook 2 → Seamless Loop *(when natural)* → Aligned CTA + Lead Magnet.
+- **README Visual Showcase:** Added real `9:16` Shorts thumbnails, `16:9` Long-Form thumbnails, live Clear-Zone frames, supported game logos row & YouTube `@DarthVaderXP` badge.
+
+---
+
 ## v1.0.0 — Gaming Edition Public Release (2026-12-30)
 **Maintained by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)**
 
