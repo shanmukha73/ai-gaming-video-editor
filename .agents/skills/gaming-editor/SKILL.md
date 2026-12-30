@@ -65,6 +65,19 @@ description: AI Gaming Video Editing & YouTube Growth System (CS2, GTA 6, highli
 - **Evaluate BEFORE editing** on the proposed dry-run AND honestly after rendering.
 - **NEVER** chop complete kills, jokes, or robbery scenes into choppy 1.5s clips just to inflate `scene_cut_rate`. Story, accuracy, and continuity ALWAYS outrank the score.
 
+## Viral Retention Blueprint (CS2 & GTA 6 — Shorts + Long-Form!)
+Structure every high-retention edit using this exact rhythm so viewers don't swipe away:
+1. **Opening Hook (`0–3s`):** Start on frame-1 action (kill, explosion, hilarious shout, or teaser flash of the wildest moment) — ZERO slow intros, logos, or silent walk-ups.
+2. **Lock-In Zone (`3–6s`):** Immediately lock curiosity by establishing the stake in 1 punchy line or visual (e.g., `"12–11 Match Point"`, `"Watch the sticky bombs..."`, `"Wait for #4..."`).
+3. **Body Block 1:** Complete setup → action → genuine reaction/payoff (never cut mid-kill or mid-joke!).
+4. **Rehook 1:** Trigger a fresh pattern interrupt right as attention dips (`~10–15s` in Shorts, `~60–90s` in Long-Form) — e.g., spark-burst transition, Express Train callout, sudden twist, weapon/arc escalation, or teammate roast (`"AND THEN IT GOT WORSE..."`).
+5. **Body Block 2 → Rehook 2 → ...:** Repeat cleanly for each additional kill sequence, clutch, funny fail, or GTA 6 arc — keep energy rising toward the best payoff!
+6. **Seamless Loop Ending *(Shorts, whenever natural!)*:** Cut the final line/visual so it flows seamlessly right back into the `0.0s` Opening Hook (helps push Average Percentage Viewed past `100%` to break the `3K` Shorts ceiling!). Skip forced loops when a hard punchline ending hits cleaner.
+7. **Aligned CTA + Lead Magnet *(after payoff ONLY — 1–1.5s on Shorts, clean outro on Long-Form):*** Match the CTA directly to what the viewer just watched:
+   - Gaming Short → point to **Full Long-Form video**, **pinned comment question**, or **duo share**.
+   - Tech / AI / Tutorial → point to the **aligned free lead magnet** (e.g., free GitHub template zip / `PROMPT_PLAYBOOK.md` in pinned comment).
+   - Never interrupt a kill, clutch, or punchline for a CTA!
+
 ## Branding, CTA & Saved Thumbnail Pattern (Permanent!)
 - Subtle `YOUR_CHANNEL` identity (never cluttered).
 - Shorts: brief 1–1.5s closing CTA ONLY after the payoff finishes (no permanent floating Subscribe/Share buttons, no fake clickable buttons).

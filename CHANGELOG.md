@@ -4,6 +4,7 @@
 **Maintained by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)**
 
 ### Added
+- **Viral Retention Blueprint (`gaming-editor/SKILL.md`):** Opening Hook (`0–3s`) → Lock-In Zone (`3–6s`) → Body Block 1 → Rehook 1 → Body Block 2 → Rehook 2 → Seamless Loop *(when natural for Shorts)* → Aligned CTA + Lead Magnet!
 - **`gaming-editor` skill (V6 Permanent Standard, Auto-Edit Beginner Mode):**
   - Primary-killer-only verification (NO assists or teammate kills counted as yours).
   - Sacred Aim / Action Clear-Zone (`y = 34%–68%` clear on Shorts; center clear on Long-Form).
